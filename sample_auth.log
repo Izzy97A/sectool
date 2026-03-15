@@ -1,0 +1,38 @@
+Mar 10 08:15:22 server sshd[1234]: Failed password for admin from 192.168.1.50 port 22 ssh2
+Mar 10 08:15:25 server sshd[1234]: Failed password for admin from 192.168.1.50 port 22 ssh2
+Mar 10 08:15:28 server sshd[1234]: Failed password for admin from 192.168.1.50 port 22 ssh2
+Mar 10 08:15:30 server sshd[1234]: Failed password for admin from 192.168.1.50 port 22 ssh2
+Mar 10 08:15:33 server sshd[1234]: Failed password for admin from 192.168.1.50 port 22 ssh2
+Mar 10 08:15:36 server sshd[1234]: Failed password for admin from 192.168.1.50 port 22 ssh2
+Mar 10 08:15:40 server sshd[1234]: Failed password for admin from 192.168.1.50 port 22 ssh2
+Mar 10 09:22:11 server sshd[1245]: Failed password for root from 10.0.0.88 port 22 ssh2
+Mar 10 09:22:14 server sshd[1245]: Failed password for root from 10.0.0.88 port 22 ssh2
+Mar 10 09:22:17 server sshd[1245]: Failed password for root from 10.0.0.88 port 22 ssh2
+Mar 10 09:22:20 server sshd[1245]: Failed password for root from 10.0.0.88 port 22 ssh2
+Mar 10 09:22:23 server sshd[1245]: Failed password for root from 10.0.0.88 port 22 ssh2
+Mar 10 09:22:26 server sshd[1245]: Failed password for root from 10.0.0.88 port 22 ssh2
+Mar 10 10:05:44 server sshd[1300]: Accepted password for ezekiel from 172.16.0.10 port 22 ssh2
+Mar 10 10:30:12 server sshd[1310]: Invalid user test from 203.0.113.5 port 22 ssh2
+Mar 10 10:30:15 server sshd[1310]: Failed password for invalid user test from 203.0.113.5 port 22 ssh2
+Mar 10 10:30:20 server sshd[1310]: Invalid user guest from 203.0.113.5 port 22 ssh2
+Mar 10 10:30:23 server sshd[1310]: Failed password for invalid user guest from 203.0.113.5 port 22 ssh2
+Mar 10 10:30:28 server sshd[1310]: Invalid user ubuntu from 203.0.113.5 port 22 ssh2
+Mar 10 10:30:31 server sshd[1310]: Failed password for invalid user ubuntu from 203.0.113.5 port 22 ssh2
+Mar 10 10:30:35 server sshd[1310]: Invalid user postgres from 203.0.113.5 port 22 ssh2
+Mar 10 10:30:38 server sshd[1310]: Failed password for invalid user postgres from 203.0.113.5 port 22 ssh2
+Mar 10 10:30:42 server sshd[1310]: Invalid user mysql from 203.0.113.5 port 22 ssh2
+Mar 10 10:30:45 server sshd[1310]: Failed password for invalid user mysql from 203.0.113.5 port 22 ssh2
+Mar 10 10:30:50 server sshd[1310]: Invalid user oracle from 203.0.113.5 port 22 ssh2
+Mar 10 10:30:53 server sshd[1310]: Failed password for invalid user oracle from 203.0.113.5 port 22 ssh2
+Mar 10 02:14:33 server sshd[1400]: Failed password for deploy from 45.33.32.156 port 22 ssh2
+Mar 10 02:14:36 server sshd[1400]: Failed password for deploy from 45.33.32.156 port 22 ssh2
+Mar 10 02:14:39 server sshd[1400]: Failed password for deploy from 45.33.32.156 port 22 ssh2
+Mar 10 02:45:10 server sshd[1410]: Accepted password for deploy from 45.33.32.156 port 22 ssh2
+Mar 10 11:00:05 server sudo: ezekiel : TTY=pts/0 ; PWD=/home/ezekiel ; USER=root ; COMMAND=/usr/bin/apt update
+Mar 10 11:05:22 server sudo: ezekiel : TTY=pts/0 ; PWD=/home/ezekiel ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Mar 10 11:30:44 server sudo: deploy : TTY=pts/1 ; PWD=/var/www ; USER=root ; COMMAND=/usr/bin/docker ps
+Mar 10 14:20:10 server sshd[1500]: Failed password for admin from 198.51.100.22 port 22 ssh2
+Mar 10 14:20:13 server sshd[1500]: Failed password for admin from 198.51.100.22 port 22 ssh2
+Mar 10 14:20:16 server sshd[1500]: Failed password for admin from 198.51.100.22 port 22 ssh2
+Mar 10 15:00:00 server sshd[1550]: Accepted publickey for ezekiel from 172.16.0.10 port 22 ssh2
+Mar 10 03:12:55 server sshd[1600]: Accepted password for root from 10.0.0.88 port 22 ssh2
